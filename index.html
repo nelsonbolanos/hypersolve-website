@@ -260,7 +260,7 @@
       Hypersolve Technologies sets it up for your business, connects it to what you already run, and
       stays on the line after it&rsquo;s live.</p>
     <div class="cta">
-      <a href="#contact" class="btn" data-i18n="cta1">Book a 30-minute demo</a>
+      <a href="https://anycast-content.excom.ai/a/book-a-demo-with-hypersolve-08a42259?lang=en" class="btn" data-book target="_blank" rel="noopener" data-i18n="cta1">Book a 30-minute demo</a>
       <a href="#how" class="btn ghost" data-i18n="cta2">See how it works</a>
     </div>
     <div class="heroFacts">
@@ -573,7 +573,7 @@
           the longest. If Anycast isn&rsquo;t the right answer, we&rsquo;ll say so &mdash; we&rsquo;d rather keep the
           relationship than make the sale.</p>
         <div class="cta">
-          <a href="mailto:hugo@hypersolve.tech?subject=Anycast%20demo" class="btn onblack" data-i18n="cta3">Book the demo</a>
+          <a href="https://anycast-content.excom.ai/a/book-a-demo-with-hypersolve-08a42259?lang=en" class="btn onblack" data-book target="_blank" rel="noopener" data-i18n="cta3">Book the demo</a>
         </div>
       </div>
       <div>
@@ -807,6 +807,9 @@
     if(ogDesc) ogDesc.setAttribute('content', d.ogd || I18N.en.ogd);
     buttons.forEach(function(b){
       b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+    });
+    document.querySelectorAll('a[data-book]').forEach(function(a){
+      a.href = 'https://anycast-content.excom.ai/a/book-a-demo-with-hypersolve-08a42259?lang=' + lang;
     });
     try { localStorage.setItem('hs-lang', lang); } catch(e){}
   }
